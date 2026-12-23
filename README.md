@@ -2,6 +2,13 @@
 # 💫 About Me:
 🚀 I'm currently working on Java Backend Development and REST APIs<br><br>👯 I'm looking to collaborate on Java, Spring Boot, and open-source projects<br><br>🤝 I'm looking for help with System Design, Backend Architecture, and scalable applications<br><br>🌱 I'm currently learning Spring Boot, SQL, Backend Development, and Machine Learning<br><br>💬 Ask me about Java, Data Structures & Algorithms, Competitive Programming, and Backend Development<br><br>⚡ Fun fact: I've solved 1100+ DSA problems across LeetCode, CodeChef, GeeksforGeeks, and Codeforces!
 
+🌍 Open Source Contributions
+
+- 🚀 "Quarkiverse – Quarkus Resend" (https://github.com/quarkiverse/quarkus-resend)
+  - Contributed to an open-source Java project.
+  - Successfully submitted a Pull Request that was reviewed and merged into the main repository.
+  - Collaborated through GitHub issues and the pull request workflow.
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/anubhav-ratan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anubhavratan57@gmail.com) 
